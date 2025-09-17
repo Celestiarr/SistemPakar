@@ -1,0 +1,199 @@
+/* Import Google Font (Contoh: Poppins dan Playfair Display) */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&family=Playfair+Display:wght@700&display=swap');
+
+body {
+    font-family: 'Poppins', sans-serif; /* Menggunakan Poppins sebagai font utama */
+    background: linear-gradient(135deg, #f0f4f8 0%, #d9e2ec 100%); /* Gradien latar belakang yang mewah */
+    padding: 40px; /* Padding lebih besar */
+    line-height: 1.7; /* Line-height sedikit lebih lega */
+    color: #333; /* Warna teks dasar */
+    display: flex; /* Untuk centering konten vertikal */
+    justify-content: center; /* Untuk centering konten horizontal */
+    align-items: center; /* Untuk centering konten vertikal */
+    min-height: 100vh; /* Memastikan body mengambil tinggi penuh viewport */
+    margin: 0; /* Menghilangkan margin default body */
+}
+
+.container {
+    max-width: 750px; /* Lebar yang sedikit lebih luas */
+    background: #ffffff; /* Latar belakang putih solid */
+    padding: 50px; /* Padding lebih besar */
+    border-radius: 15px; /* Sudut lebih membulat */
+    /* Bayangan yang lebih kompleks dan mewah */
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.15),
+                0 5px 15px rgba(0, 0, 0, 0.08);
+    animation: fadeIn 1s ease-out; /* Animasi fade-in saat load */
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+h2 {
+    font-family: 'Playfair Display', serif; /* Font serif untuk judul utama */
+    font-size: 2.8em; /* Ukuran font lebih besar */
+    color: #1a202c; /* Warna gelap yang elegan */
+    text-align: center;
+    margin-bottom: 40px; /* Margin bawah lebih besar */
+    text-shadow: 1px 1px 2px rgba(0,0,0,0.05); /* Sedikit text shadow */
+    position: relative;
+    padding-bottom: 15px;
+}
+
+h2::after { /* Garis bawah elegan untuk h2 */
+    content: '';
+    display: block;
+    width: 60px;
+    height: 4px;
+    background: linear-gradient(90deg, #6a82fb, #fc5c7d); /* Gradien warna untuk garis */
+    margin: 10px auto 0;
+    border-radius: 2px;
+}
+
+h3 {
+    font-family: 'Poppins', sans-serif;
+    font-size: 1.6em; /* Ukuran font sedikit lebih besar */
+    color: #4a5568; /* Warna abu-abu gelap */
+    margin-top: 40px; /* Margin atas lebih besar */
+    margin-bottom: 20px;
+    border-bottom: 2px solid #e2e8f0; /* Garis bawah yang lebih tebal */
+    padding-bottom: 10px;
+}
+
+label {
+    display: block;
+    margin-top: 25px; /* Margin atas lebih besar */
+    margin-bottom: 10px;
+    font-weight: 600; /* Font lebih tebal */
+    color: #2d3748; /* Warna teks label yang lebih gelap */
+    font-size: 1.1em; /* Ukuran font sedikit lebih besar */
+}
+
+.question-block {
+    margin-bottom: 35px; /* Spasi antar blok pertanyaan lebih besar */
+    padding: 15px;
+    background-color: #f7fafc; /* Latar belakang untuk setiap blok pertanyaan */
+    border-left: 5px solid #a0aec0; /* Garis kiri sebagai aksen */
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+}
+
+select {
+    width: 100%;
+    padding: 14px 15px; /* Padding lebih besar */
+    margin-top: 8px;
+    border-radius: 8px; /* Lebih membulat */
+    border: 1px solid #cbd5e0; /* Border lebih soft */
+    box-sizing: border-box;
+    font-size: 1.05rem; /* Ukuran font lebih proporsional */
+    color: #4a5568;
+    background-color: #fcfcfc; /* Latar belakang select */
+    appearance: none; /* Menghilangkan styling default browser */
+    background-image: url('data:image/svg+xml;utf8,<svg fill="#2d3748" height="24" viewBox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg"><path d="M7 10l5 5 5-5z"/><path d="M0 0h24v24H0z" fill="none"/></svg>'); /* Custom arrow */
+    background-repeat: no-repeat;
+    background-position: right 10px center;
+    background-size: 20px;
+    transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+select:focus {
+    outline: none;
+    border-color: #6a82fb; /* Border focus warna cerah */
+    box-shadow: 0 0 0 3px rgba(106, 130, 251, 0.2); /* Ring focus */
+}
+
+button {
+    background: linear-gradient(45deg, #6a82fb 0%, #fc5c7d 100%); /* Gradien untuk tombol */
+    color: white;
+    border: none;
+    padding: 15px 25px; /* Padding lebih besar untuk tombol */
+    margin-top: 40px; /* Margin atas lebih besar */
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 1.25rem; /* Ukuran font lebih besar */
+    font-weight: 700; /* Font lebih tebal */
+    letter-spacing: 0.05em; /* Spasi antar huruf */
+    text-transform: uppercase; /* Huruf kapital semua */
+    box-shadow: 0 8px 15px rgba(0, 0, 0, 0.15); /* Bayangan tombol */
+    transition: all 0.3s ease; /* Transisi untuk semua properti */
+}
+
+button:hover {
+    background: linear-gradient(45deg, #fc5c7d 0%, #6a82fb 100%); /* Balik gradien saat hover */
+    box-shadow: 0 12px 20px rgba(0, 0, 0, 0.25); /* Bayangan lebih dalam saat hover */
+    transform: translateY(-3px); /* Efek angkat */
+}
+
+button:active {
+    transform: translateY(0); /* Efek tekan */
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+ul {
+    list-style-type: none; /* Menghilangkan bullet default */
+    padding-left: 0; /* Menghilangkan padding kiri default */
+    margin-top: 20px;
+}
+
+ul li {
+    background-color: #e6eef6; /* Latar belakang item list */
+    padding: 15px 20px;
+    margin-bottom: 10px;
+    border-radius: 8px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 1.1em;
+    font-weight: 500;
+    color: #2c5282;
+    border-left: 6px solid #4299e1; /* Garis aksen kiri */
+    box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+    transition: transform 0.2s ease;
+}
+
+ul li:hover {
+    transform: translateX(5px); /* Efek geser saat hover */
+}
+
+/* Style untuk pesan jika tidak ada rekomendasi */
+p {
+    margin-top: 20px;
+    line-height: 1.8;
+    color: #4a5568;
+    font-size: 1.1em;
+    text-align: center;
+}
+
+p a {
+    color: #6a82fb;
+    text-decoration: none;
+    font-weight: 600;
+    transition: color 0.3s ease;
+}
+
+p a:hover {
+    color: #fc5c7d;
+    text-decoration: underline;
+}
+
+/* Responsif dasar untuk layar lebih kecil */
+@media (max-width: 768px) {
+    body {
+        padding: 20px;
+    }
+    .container {
+        padding: 30px;
+        max-width: 90%;
+    }
+    h2 {
+        font-size: 2em;
+    }
+    h3 {
+        font-size: 1.4em;
+    }
+    select, button {
+        padding: 12px;
+        font-size: 1rem;
+    }
+}
